@@ -18,85 +18,84 @@
 | Title | CS Student |
 | Stack | Java, Python, JavaScript, C, C++, React.js, Vite, HTML5, CSS3, Tailwind CSS, Node.js, Express.js, Spring Boot 3, Spring Security 6, JWT Authentication, Spring Data JPA, Hibernate, REST APIs, AWS, Vercel, Render, Docker, Machine Learning, NLP, OpenAI API, Groq API, Prompt Engineering, MySQL, PostgreSQL, MongoDB, SQLite |
 | Launched Projects | Community Engagement Project, Smart Expense Tracker, Full Stack Developer Portfolio, Agentic Honey-Pot for Scam Detection & Intelligence Extraction, Doctor & Patient Management System |
-| Certifications | None listed |
 | Status | Computer Science Engineering undergraduate focused on software development, problem solving, and emerging technologies. |
 | Open To | Internship opportunities, entry-level roles |
 
 ## Featured Projects
 
-### Community Engagement Project
+### [Community Engagement Project](https://github.com/harshmundada25/leprosy_awareness)
 
-Repo: [harshmundada25/leprosy_awareness](https://github.com/harshmundada25/leprosy_awareness)
+<p>
+	<a href="https://github.com/harshmundada25/leprosy_awareness"><img src="https://img.shields.io/badge/Code-0b1120?style=for-the-badge&logo=github&logoColor=7dd3fc&color=0b1120" alt="Code" /></a>
+</p>
 
-Developed an interactive web platform to raise awareness about leprosy and support fundraising for the Anandwan community with a responsive, user-friendly experience.
+An interactive awareness and fundraising platform for the Anandwan community, built to keep the layout clean, approachable, and mobile-friendly.
 
-| Layer | Technology |
+| Area | Stack |
 | --- | --- |
 | Frontend | HTML, CSS, JavaScript, React |
 | Backend | Express.js |
 | Focus | Awareness content, donation flow, dynamic content delivery |
 
-[Code](https://github.com/harshmundada25/leprosy_awareness)
+### [Smart Expense Tracker](https://github.com/harshmundada25/smart-expense-tracker)
 
-### Smart Expense Tracker
+<p>
+	<a href="https://github.com/harshmundada25/smart-expense-tracker"><img src="https://img.shields.io/badge/Code-0b1120?style=for-the-badge&logo=github&logoColor=7dd3fc&color=0b1120" alt="Code" /></a>
+</p>
 
-Repo: [harshmundada25/smart-expense-tracker](https://github.com/harshmundada25/smart-expense-tracker)
+Data-first expense tracking with interactive charts, category analysis, and a simple workflow for everyday budgeting.
 
-Built a data-driven web application to help users manage and analyze personal expenses with secure authentication and interactive data visualization.
-
-| Layer | Technology |
+| Area | Stack |
 | --- | --- |
-| Frontend | Streamlit |
-| Backend | Python |
+| App | Streamlit |
+| Language | Python |
 | Data | SQLite, Plotly, Pandas |
 | Focus | Expense tracking, category analysis, monthly trends |
 
-[Code](https://github.com/harshmundada25/smart-expense-tracker)
+### [Full Stack Developer Portfolio](https://github.com/harshmundada25/portfolio)
 
-### Full Stack Developer Portfolio
+<p>
+	<a href="https://github.com/harshmundada25/portfolio"><img src="https://img.shields.io/badge/Code-0b1120?style=for-the-badge&logo=github&logoColor=7dd3fc&color=0b1120" alt="Code" /></a>
+</p>
 
-Repo: [harshmundada25/portfolio](https://github.com/harshmundada25/portfolio)
+Personal portfolio site with contact flow, backend integration, and a polished presentation of projects, skills, and experience.
 
-Designed and developed a modern full-stack personal portfolio website to showcase projects, skills, and professional background with backend integration.
-
-| Layer | Technology |
+| Area | Stack |
 | --- | --- |
 | Frontend | React.js, Vite, Tailwind CSS |
 | Backend | Node.js, Express.js, Nodemailer |
 | Data | MongoDB |
 | Focus | Contact system, email notifications, admin message access |
 
-[Code](https://github.com/harshmundada25/portfolio)
+### [Agentic Honey-Pot for Scam Detection & Intelligence Extraction](https://github.com/harshmundada25/guvi_honeypot)
 
-### Agentic Honey-Pot for Scam Detection & Intelligence Extraction
+<p>
+	<a href="https://github.com/harshmundada25/guvi_honeypot"><img src="https://img.shields.io/badge/Code-0b1120?style=for-the-badge&logo=github&logoColor=7dd3fc&color=0b1120" alt="Code" /></a>
+</p>
 
-Repo: [harshmundada25/guvi_honeypot](https://github.com/harshmundada25/guvi_honeypot)
+An agentic scam-trap that keeps suspicious conversations going safely while extracting useful intelligence for reporting.
 
-A trap for scam chats that spots fake messages, replies like a real person to keep the scammer talking, and sends an alert with the details.
-
-| Layer | Technology |
+| Area | Stack |
 | --- | --- |
 | Backend | Python, Flask |
 | AI | Machine Learning, AI auto-replies |
 | Infra | Docker, APIs |
 | Focus | Scam detection, safe interaction, structured extraction |
 
-[Code](https://github.com/harshmundada25/guvi_honeypot)
+### [Doctor & Patient Management System](https://github.com/harshmundada25/doctor-patient-management-system)
 
-### Doctor & Patient Management System
+<p>
+	<a href="https://github.com/harshmundada25/doctor-patient-management-system"><img src="https://img.shields.io/badge/Code-0b1120?style=for-the-badge&logo=github&logoColor=7dd3fc&color=0b1120" alt="Code" /></a>
+</p>
 
-Repo: [harshmundada25/doctor-patient-management-system](https://github.com/harshmundada25/doctor-patient-management-system)
+Healthcare management platform with separate access for doctors, patients, and admins, built for structured workflow and secure authentication.
 
-Built a secure healthcare management platform for doctors, patients, appointments, prescriptions, and medical records with JWT-based authentication and role-based access control.
-
-| Layer | Technology |
+| Area | Stack |
 | --- | --- |
 | Frontend | React, Vite, Tailwind CSS, Axios, Recharts |
 | Backend | Java 21, Spring Boot 3, Spring Security 6, JWT, Swagger/OpenAPI |
 | Data | MySQL, Spring Data JPA, Hibernate |
 | Focus | Protected dashboards, appointment booking, prescription tracking |
-
-[Code](https://github.com/harshmundada25/doctor-patient-management-system)
 
 ## Tech Stack
 
@@ -124,21 +123,31 @@ Built a secure healthcare management platform for doctors, patients, appointment
 	<img src="https://skillicons.dev/icons?i=aws,vercel,postman,maven,streamlit" alt="cloud dev tools" />
 </p>
 
-### AI / Data
+### AI
 
 <p>
-	<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,sqlite,pandas,numpy,sklearn,openai" alt="ai data" />
+	<img src="https://skillicons.dev/icons?i=openai,sklearn" alt="ai tools" />
+</p>
+
+### Data / Databases
+
+<p>
+	<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,sqlite,pandas,numpy" alt="data databases" />
 </p>
 
 ## GitHub Snapshot
 
-| Item | Link |
-| --- | --- |
-| Profile | [github.com/harshmundada25](https://github.com/harshmundada25) |
-| Stats | [View GitHub stats on profile](https://github.com/harshmundada25?tab=overview) |
-| Trophies | [View trophy generators on GitHub profile README](https://github.com/harshmundada25) |
+<p align="center">
+	<a href="https://github.com/harshmundada25"><img src="https://img.shields.io/badge/Profile-0b1120?style=for-the-badge&logo=github&logoColor=7dd3fc&color=0b1120" alt="Profile" /></a>
+	<a href="https://github.com/harshmundada25?tab=repositories"><img src="https://img.shields.io/badge/Repos-0b1120?style=for-the-badge&logo=github&logoColor=7dd3fc&color=0b1120" alt="Repositories" /></a>
+	<a href="https://github.com/harshmundada25?tab=stars"><img src="https://img.shields.io/badge/Stars-0b1120?style=for-the-badge&logo=github&logoColor=7dd3fc&color=0b1120" alt="Stars" /></a>
+	<a href="https://github.com/harshmundada25?tab=followers"><img src="https://img.shields.io/badge/Followers-0b1120?style=for-the-badge&logo=github&logoColor=7dd3fc&color=0b1120" alt="Followers" /></a>
+	<a href="https://github.com/harshmundada25?tab=activity"><img src="https://img.shields.io/badge/Activity-0b1120?style=for-the-badge&logo=github&logoColor=7dd3fc&color=0b1120" alt="Activity" /></a>
+</p>
 
-If you want a generated stats card later, I can add one back, but the version above avoids broken third-party image redirects.
+<p align="center">
+	A live dashboard of my GitHub profile instead of broken third-party cards.
+</p>
 
 ## Contribution Activity
 
