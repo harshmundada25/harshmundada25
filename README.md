@@ -26,76 +26,116 @@
 ### [Community Engagement Project](https://github.com/harshmundada25/leprosy_awareness)
 
 <p>
-	<a href="https://github.com/harshmundada25/leprosy_awareness"><img src="https://img.shields.io/badge/Code-0b1120?style=for-the-badge&logo=github&logoColor=7dd3fc&color=0b1120" alt="Code" /></a>
+	<a href="https://github.com/harshmundada25/leprosy_awareness"><img src="https://img.shields.io/badge/Repo%20%26%20Code-0b1120?style=for-the-badge&logo=github&logoColor=7dd3fc&color=0b1120" alt="Repo and Code" /></a>
 </p>
 
-An interactive awareness and fundraising platform for the Anandwan community, built to keep the layout clean, approachable, and mobile-friendly.
+An interactive awareness and fundraising platform for the Anandwan community, designed to stay clean, approachable, and mobile-friendly.
 
-| Area | Stack |
+| Area | Details |
 | --- | --- |
 | Frontend | HTML, CSS, JavaScript, React |
 | Backend | Express.js |
 | Focus | Awareness content, donation flow, dynamic content delivery |
 
+Highlights:
+
+- Responsive layout for awareness and donation storytelling
+- Backend-backed dynamic content flow
+- Simple experience focused on clarity and accessibility
+
+[Open Repository](https://github.com/harshmundada25/leprosy_awareness)
+
 ### [Smart Expense Tracker](https://github.com/harshmundada25/smart-expense-tracker)
 
 <p>
-	<a href="https://github.com/harshmundada25/smart-expense-tracker"><img src="https://img.shields.io/badge/Code-0b1120?style=for-the-badge&logo=github&logoColor=7dd3fc&color=0b1120" alt="Code" /></a>
+	<a href="https://github.com/harshmundada25/smart-expense-tracker"><img src="https://img.shields.io/badge/Repo%20%26%20Code-0b1120?style=for-the-badge&logo=github&logoColor=7dd3fc&color=0b1120" alt="Repo and Code" /></a>
 </p>
 
 Data-first expense tracking with interactive charts, category analysis, and a simple workflow for everyday budgeting.
 
-| Area | Stack |
+| Area | Details |
 | --- | --- |
 | App | Streamlit |
 | Language | Python |
 | Data | SQLite, Plotly, Pandas |
 | Focus | Expense tracking, category analysis, monthly trends |
 
+Highlights:
+
+- Clear visualization of monthly trends and spending categories
+- Lightweight workflow for everyday expense management
+- Built around data clarity and fast review
+
+[Open Repository](https://github.com/harshmundada25/smart-expense-tracker)
+
 ### [Full Stack Developer Portfolio](https://github.com/harshmundada25/portfolio)
 
 <p>
-	<a href="https://github.com/harshmundada25/portfolio"><img src="https://img.shields.io/badge/Code-0b1120?style=for-the-badge&logo=github&logoColor=7dd3fc&color=0b1120" alt="Code" /></a>
+	<a href="https://github.com/harshmundada25/portfolio"><img src="https://img.shields.io/badge/Repo%20%26%20Code-0b1120?style=for-the-badge&logo=github&logoColor=7dd3fc&color=0b1120" alt="Repo and Code" /></a>
 </p>
 
 Personal portfolio site with contact flow, backend integration, and a polished presentation of projects, skills, and experience.
 
-| Area | Stack |
+| Area | Details |
 | --- | --- |
 | Frontend | React.js, Vite, Tailwind CSS |
 | Backend | Node.js, Express.js, Nodemailer |
 | Data | MongoDB |
 | Focus | Contact system, email notifications, admin message access |
 
+Highlights:
+
+- Showcases a polished developer brand and technical range
+- Includes contact handling with backend integration
+- Designed as a reusable public-facing presence
+
+[Open Repository](https://github.com/harshmundada25/portfolio)
+
 ### [Agentic Honey-Pot for Scam Detection & Intelligence Extraction](https://github.com/harshmundada25/guvi_honeypot)
 
 <p>
-	<a href="https://github.com/harshmundada25/guvi_honeypot"><img src="https://img.shields.io/badge/Code-0b1120?style=for-the-badge&logo=github&logoColor=7dd3fc&color=0b1120" alt="Code" /></a>
+	<a href="https://github.com/harshmundada25/guvi_honeypot"><img src="https://img.shields.io/badge/Repo%20%26%20Code-0b1120?style=for-the-badge&logo=github&logoColor=7dd3fc&color=0b1120" alt="Repo and Code" /></a>
 </p>
 
 An agentic scam-trap that keeps suspicious conversations going safely while extracting useful intelligence for reporting.
 
-| Area | Stack |
+| Area | Details |
 | --- | --- |
 | Backend | Python, Flask |
 | AI | Machine Learning, AI auto-replies |
 | Infra | Docker, APIs |
 | Focus | Scam detection, safe interaction, structured extraction |
 
+Highlights:
+
+- Keeps suspicious chats engaged safely to gather signals
+- Extracts useful intel for reporting and analysis
+- Built with deployment and automation in mind
+
+[Open Repository](https://github.com/harshmundada25/guvi_honeypot)
+
 ### [Doctor & Patient Management System](https://github.com/harshmundada25/doctor-patient-management-system)
 
 <p>
-	<a href="https://github.com/harshmundada25/doctor-patient-management-system"><img src="https://img.shields.io/badge/Code-0b1120?style=for-the-badge&logo=github&logoColor=7dd3fc&color=0b1120" alt="Code" /></a>
+	<a href="https://github.com/harshmundada25/doctor-patient-management-system"><img src="https://img.shields.io/badge/Repo%20%26%20Code-0b1120?style=for-the-badge&logo=github&logoColor=7dd3fc&color=0b1120" alt="Repo and Code" /></a>
 </p>
 
 Healthcare management platform with separate access for doctors, patients, and admins, built for structured workflow and secure authentication.
 
-| Area | Stack |
+| Area | Details |
 | --- | --- |
 | Frontend | React, Vite, Tailwind CSS, Axios, Recharts |
 | Backend | Java 21, Spring Boot 3, Spring Security 6, JWT, Swagger/OpenAPI |
 | Data | MySQL, Spring Data JPA, Hibernate |
 | Focus | Protected dashboards, appointment booking, prescription tracking |
+
+Highlights:
+
+- Role-based workflows for doctor, patient, and admin access
+- JWT-secured sessions and protected routes
+- Structured healthcare operations with API documentation
+
+[Open Repository](https://github.com/harshmundada25/doctor-patient-management-system)
 
 ## Tech Stack
 
@@ -126,7 +166,8 @@ Healthcare management platform with separate access for doctors, patients, and a
 ### AI
 
 <p>
-	<img src="https://skillicons.dev/icons?i=openai,sklearn" alt="ai tools" />
+	<a href="https://openai.com/"><img src="https://img.shields.io/badge/OpenAI-0b1120?style=for-the-badge&logo=openai&logoColor=7dd3fc&color=0b1120" alt="OpenAI" /></a>
+	<a href="https://groq.com/"><img src="https://img.shields.io/badge/Groq-0b1120?style=for-the-badge&color=0b1120" alt="Groq" /></a>
 </p>
 
 ### Data / Databases
@@ -146,7 +187,7 @@ Healthcare management platform with separate access for doctors, patients, and a
 </p>
 
 <p align="center">
-	A live dashboard of my GitHub profile instead of broken third-party cards.
+	Live profile dashboard links instead of broken third-party cards.
 </p>
 
 ## Contribution Activity
