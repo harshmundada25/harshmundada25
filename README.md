@@ -26,7 +26,10 @@ const whoIAm = {
 	},
 	launchedProjects: [
 		"Community Engagement Project (leprosy_awareness)",
-		"Smart Expense Tracker (smart-expense-tracker)"
+		"Smart Expense Tracker (smart-expense-tracker)",
+		"Full Stack Developer Portfolio (portfolio)",
+		"Agentic Honey-Pot for Scam Detection & Intelligence Extraction (guvi_honeypot)",
+		"Doctor & Patient Management System (doctor-patient-management-system)"
 	],
 	certifications: [],
 	status: "Computer Science Engineering undergraduate focused on software development, problem solving, and emerging technologies.",
@@ -35,6 +38,72 @@ const whoIAm = {
 ```
 
 ## Featured Projects
+
+### Community Engagement Project
+
+<p align="center">
+	<img src="https://github-readme-stats.vercel.app/api/pin/?username=harshmundada25&repo=leprosy_awareness&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=d1d5db&bg_color=0b1120" alt="Community Engagement Project" />
+</p>
+
+Developed an interactive web platform to raise awareness about leprosy and support fundraising for the Anandwan community with a responsive, user-friendly experience.
+
+| Layer | Technology |
+| --- | --- |
+| Frontend | HTML, CSS, JavaScript, React |
+| Backend | Express.js |
+| Focus | Awareness content, donation flow, dynamic content delivery |
+
+[Code](https://github.com/harshmundada25/leprosy_awareness)
+
+### Smart Expense Tracker
+
+<p align="center">
+	<img src="https://github-readme-stats.vercel.app/api/pin/?username=harshmundada25&repo=smart-expense-tracker&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=d1d5db&bg_color=0b1120" alt="Smart Expense Tracker" />
+</p>
+
+Built a data-driven web application to help users manage and analyze personal expenses with secure authentication and interactive data visualization.
+
+| Layer | Technology |
+| --- | --- |
+| Frontend | Python, Streamlit |
+| Data | SQLite, Plotly, Pandas |
+| Focus | Expense tracking, category analysis, monthly trends |
+
+[Code](https://github.com/harshmundada25/smart-expense-tracker)
+
+### Full Stack Developer Portfolio
+
+<p align="center">
+	<img src="https://github-readme-stats.vercel.app/api/pin/?username=harshmundada25&repo=portfolio&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=d1d5db&bg_color=0b1120" alt="Full Stack Developer Portfolio" />
+</p>
+
+Designed and developed a modern full-stack personal portfolio website to showcase projects, skills, and professional background with backend integration.
+
+| Layer | Technology |
+| --- | --- |
+| Frontend | React.js, Vite, Tailwind CSS |
+| Backend | Node.js, Express.js, Nodemailer |
+| Data | MongoDB |
+| Focus | Contact system, email notifications, admin message access |
+
+[Code](https://github.com/harshmundada25/portfolio)
+
+### Agentic Honey-Pot for Scam Detection & Intelligence Extraction
+
+<p align="center">
+	<img src="https://github-readme-stats.vercel.app/api/pin/?username=harshmundada25&repo=guvi_honeypot&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=d1d5db&bg_color=0b1120" alt="Agentic Honey-Pot for Scam Detection & Intelligence Extraction" />
+</p>
+
+A trap for scam chats that spots fake messages, replies like a real person to keep the scammer talking, and sends an alert with the details.
+
+| Layer | Technology |
+| --- | --- |
+| Backend | Python, Flask |
+| AI | Machine Learning, AI auto-replies |
+| Infra | Docker, APIs |
+| Focus | Scam detection, safe interaction, structured extraction |
+
+[Code](https://github.com/harshmundada25/guvi_honeypot)
 
 ### Doctor & Patient Management System
 
@@ -52,22 +121,6 @@ Built a secure healthcare management platform for doctors, patients, appointment
 | Focus | Protected dashboards, appointment booking, prescription tracking |
 
 [Code](https://github.com/harshmundada25/doctor-patient-management-system)
-
-### Community Engagement Project
-
-<p align="center">
-	<img src="https://github-readme-stats.vercel.app/api/pin/?username=harshmundada25&repo=leprosy_awareness&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=d1d5db&bg_color=0b1120" alt="Community Engagement Project" />
-</p>
-
-Developed an interactive web platform to raise awareness about leprosy and support fundraising for the Anandwan community with a responsive, user-friendly experience.
-
-| Layer | Technology |
-| --- | --- |
-| Frontend | HTML, CSS, JavaScript, React |
-| Backend | Express.js |
-| Focus | Awareness content, donation flow, dynamic content delivery |
-
-[Code](https://github.com/harshmundada25/leprosy_awareness)
 
 ## Tech Stack
 
